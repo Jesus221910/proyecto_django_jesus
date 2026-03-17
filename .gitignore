@@ -1,0 +1,4 @@
+estructura/
+__pycache__/
+db.sqlite3
+.vscode/
